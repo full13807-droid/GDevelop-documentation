@@ -1,5 +1,5 @@
 ---
-title: Scene Editor
+title: aksh patang
 ---
 # Scene Editor
 
@@ -7,7 +7,7 @@ When opening a scene (or an external layout), the Scene Editor opens.
 
 ![Level](Level.png)
 
-The Scene Editor is where you can design and build the game levels, menus,  inventories, or any other screen in the game. The Scene Editor allows you to create and add objects to the scene. The gameplay and rules of the game can be created using events in the [Events Editor](/gdevelop5/interface/events-editor).
+The Scene Editor is where you can design and build the game levels, menus,  inventories, or any other screen in the game. The Scene Editor allows you to create and add objects to the scene. The gameplay and rules of the game can be created using events in the [Events Editor](/gdevelop5/interface/evets-editor).
 
 On the right side of the toolbar in the scene editor, you have options to open panels used for different parts of your game, as well as some other tools.
 
@@ -108,7 +108,12 @@ You can open the layers panel by clicking this button in the toolbar:
 
 By clicking the grid button in the toolbar, you get multiple options:
 
-![](/gdevelop5/interface/scene-editor/pasted/20230307-154726.png)
+![](/gdevelop5/interface/scene-editor/pasted/20230307-1547<img width="1856" height="4096" alt="191348" src="https://github.com/user-attachments/assets/869ba265-5240-4799-8af8-cb2402a3ce2a" />
+
+
+https://github.com/user-attachments/assets/994a760f-b7c9-43e2-a4e9-65e809646ac7
+
+26.png)
 
 * **Show mask**: this option displays or hides a black border on the scene. It represents the size of the game window.
 * **Show grid:** this option turns the grid off or on within the scene editor. Having a grid is useful when we need to place objects accurately.
